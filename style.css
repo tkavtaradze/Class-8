@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  align-items:center;
+  box-sizing: border-box;
+}
+
+p {
+    font-weight: 300px;
+    font-size: 18px;
+    color: rgba(148, 148, 148, 1);
+}
+
+.header {
+    font-weight: 600px;
+    font-size: 30px;
+    color: rgba(33, 33, 33, 1); 
+    gap: 5px;  
+}
+
+.createacc {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: flex-start;
+    align-content: space-between;
+    gap: 10px;
+}
+
+label {
+    font-weight: 400px;
+    font-size: 20px;
+    color: rgba(33, 33, 33, 1);
+}
+
+.container { 
+    width: 434px;
+    height: 794px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    margin: 20px;
+    padding: 10px;
+}
+
+.red {
+    color: rgba(235, 56, 0, 1);
+}
+
+.blue {
+    color: rgba(114, 113, 255, 1);
+    text-decoration: underline;
+}
+
+.placeholder {
+    font-weight: 300px;
+    font-size: 18px;
+    color: rgba(148, 148, 148, 1);
+    gap: 10px;
+}
+
+.body {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-content: space-between;
+    height: 100vh;
+}
+
+.passcode {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 0px;
+    margin: 0px;
+}
+
+.create { 
+    width: 433px;
+    height: 69px;
+    font-weight: 600px;
+    font-size: 20;
+    background-color: rgba(68, 67, 255, 1);
+    color: rgba(255, 255, 255, 1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    gap: 10px;
+    margin: 20px;
+}
+
+.signup {
+    width: 433px;
+    height: 69px;
+    border-style: solid; 
+    border-color: rgba(148, 148, 148, 1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    font-weight: 600px;
+    font-size: 20px;
+    color: rgba(68, 67, 255, 1);
+    margin: 20px;
+    gap: 10px;
+}
+
+.info {
+    display: flex;
+    flex-direction: left;
+    justify-content: space-evenly;
+    margin: 30px;
+    gap: 25px;
+}
+
+.already {  
+    font-weight: 300px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+}
+
+label {
+    gap: 10px;
+}
